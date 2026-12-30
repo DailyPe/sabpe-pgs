@@ -11,7 +11,7 @@
   "dependencies": {
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.1",
-    "firebase": "^12.6.0",
+    "firebase": "^13.5.1",
     "lucide-react": "^0.469.0",
     "next": "16.0.4",
     "react": "19.2.0",
